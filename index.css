@@ -1,0 +1,267 @@
+body {
+    margin: 0;
+    padding: 0;  
+    font-family: 'smythe';
+    background-color: #FFFFFF;
+} 
+
+header{
+    background-image: url('/ferks-guare-KEZdWfYD-ow-unsplash.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 165px;
+    width: auto;
+    color: #FFFFFF;
+}
+
+h1, h2{
+    margin: 0;
+}
+
+h1{
+    font-size: 2.5rem;
+}
+
+h2{
+    font-size: 1.375rem;
+}
+
+.header-text{
+padding: 3.5rem 2.875rem;
+display: flex;
+flex-direction: column;
+row-gap: 0.5rem;
+}
+
+.menu-section{
+    margin-top: 67px;
+}
+
+.item{
+    display: flex;
+    justify-content: space-between;
+    margin: 45px 50px;
+}
+
+.item-icon-text{
+    display: flex;
+    flex-direction: col;
+    column-gap: 31px;
+}
+
+.item-emoji{
+    font-size: 4.875rem;
+    margin: 0;
+}
+
+.item-text{
+    display: flex;
+    flex-direction: column;
+    row-gap: 0.5rem;
+}
+
+.item-text-name{
+    font-size: 1.75rem;
+    margin:0;
+    font-weight: 100;
+}
+
+.item-text-ingredients {
+    font-size: 1rem;
+    color: #8B8B8B;
+    margin:0;
+    
+}
+
+.item-text-price{
+    font-size: 1.25rem;
+    margin:0;
+}
+
+.add-more-of-item-btn{
+    margin: 0;
+    border: 1.5px solid;
+    border-radius: 100px;
+    font-family: "inter";
+    height: 3.1rem;
+    width: 3.1rem;
+    font-size: 2rem;
+    font-weight: 100;
+    background-color: #FFFFFF;
+    border-color: #DEDEDE;
+    
+}
+
+.add-more-of-item-btn:hover{
+   background-color: #DEDEDE;
+}
+
+button:hover{
+    cursor: pointer;
+}
+
+
+.solid-line-seperator{
+    border-top: 1px solid #D2D2D2;
+}
+
+.order-header{
+    font-size: 28px;
+    text-align: center;
+    margin: 45px 0 60px 0;
+}
+
+.solid-line-seperator, .your-order-section{
+  margin: 0 50px  
+}
+
+.order-item-section{
+    margin: 20px 0;
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    justify-content: space-between;
+}
+
+.order-item-added{
+    display: flex;
+    flex-direction: row;
+    column-gap: 13px;
+
+}
+
+.order-item-name{
+    font-size: 28px;
+    margin: 0;
+}
+
+.order-item-btn{
+    width: 50px;
+    border: none;
+    background-color: #FFFFFF; 
+    font-size: 12px;
+    color: #BBBBBB;
+    margin-top: 8px;
+}
+
+.order-item-btn:hover{
+    color:#000000;
+}
+
+.order-item-price{
+    margin: 0;
+    font-size: 20px;
+}
+
+.item-seperator{
+    margin: 0 50px;
+    border: 0.5px solid #D2D2D2;
+}
+
+
+.order-seperator{
+    border: 1px solid #393333;
+    margin: 31px 0 14px 0;
+}
+
+.price{
+    font-size: 20px;
+    font-weight: 100;
+}
+
+.total-price{
+    display: flex;
+    justify-content: space-between;
+    margin: 15px 0;
+}
+
+.total-price-text{
+    font-size: 28px;
+    font-weight: 100;
+    color: 0E0E0E;
+    margin: 0;
+}
+
+.complete-order-btn{
+    color:#FFFFFF;
+    width: 100%;
+    height: 60px;
+    background-color: #16DB99;
+    border: none;
+    border-radius: 3px;
+    font-weight: 600;
+    font-size: 1rem;
+    margin: 53px 0;
+}
+
+.modal{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    display: none;
+    z-index: 1;
+    height: 84%;
+    width: 87%;
+    border-radius: 3px;
+    position: absolute;
+    top: 85%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #FFFFFF;
+    box-shadow: 0 0 50px 50px #D0D0D0;
+    
+}
+
+.hidden{
+    display: none;
+}
+
+.modal-inner{
+    margin: 46px 24px 0 24px;
+    display: flex;
+    flex-direction: column;
+    row-gap: 46px;
+}
+
+.modal-inner h1{
+    font-size: 24px;
+    font-weight: 600;
+    padding-left: 62px;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    row-gap: 23px;
+}
+
+input{
+    height: 71px;
+    display: flex;
+    padding-left: 26px;
+    font-size: 20px;
+    font-weight: 100;
+    margin: 0;
+}
+
+.pay-btn{
+    width: 100%;
+    height: 71px;
+    background-color: #16DB99;
+    border: none;
+    border-radius: 3px;
+    color: #FFFFFF;
+    font-weight: 600;
+    margin-top: 23px;
+}
+
+.order-confirmation{
+   background-color: #ECFDF5;
+   margin: 45px 46px;
+   color: #065F46;
+   font-size: 32px;
+   display: flex;
+   justify-content: center;
+}
+
+.order-confirmation-text{
+    margin: 0;
+}
